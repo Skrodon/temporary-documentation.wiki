@@ -22,5 +22,5 @@ Pipeline:
 HTML inspection:
 * information of [[classic metadata|extract meta elements]] from `<meta>` elements
 * all kinds of [[external references|extract references]], like `href` and `src`
-* facts from [[informational links|extract link elements, via`<link>` elements
+* facts from [[informational links|extract link elements]], via`<link>` elements
 * [[OpenGraph|extract OpenGraph]] data extract
