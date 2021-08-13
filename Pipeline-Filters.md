@@ -5,6 +5,7 @@ The "Crawl Pipeline" converts crawl results from third party crawlers into a sta
 ## Available Filters
 
 A Task can use the following Filters to select Products:
+* [[Filter Status]], which response codes do you want to see
 * [[Filter Origin]], restrict the source of the data
 * [[Filter Language]], restrict the results based on the detected language of the response
 * [[Filter Text Size]], restrict based on the size of the extracted text from the response
