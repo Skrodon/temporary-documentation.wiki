@@ -16,7 +16,7 @@ Example output:
          ],
          "shortcut icon" : [ {
                "type" : "image/x-icon",
-               "href" : "https://www.boatjump.com/assets/favicon/favicon-70547ac514d320d1b83e85a1af44000e04e.ico",
+               "href" : "https://www.boatjump.com/assets/favicon/favicon-783e85a14e.ico",
                "rel" : "shortcut icon"
             }
          ],
