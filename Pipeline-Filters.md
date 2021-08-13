@@ -41,9 +41,8 @@ html      = any HTML or XML
 domain_nl = domain in .nl
 lang_nl   = language NLD or FRY
 cities    = words "Amsterdam", "Arnhem", "Gouda"; include hit
-bike      = pattern "bike|bicycle|fiets.*; no filter only include hit 
+bike      = pattern "bike|bicycle|fiets.*; no filter, only include hit 
 
 select when html AND ((domain_nl AND lang_nl) OR cities)
 ```
-There is no strict formalism, so feel invited to use comments and other clarifying comments.  But do use the two-step approach.
-Constructing the filter is an iterative process: you probably want to fine-tune your initial attempts.
+There is no strict formalism, so feel invited to use comments and other clarifying syntax.  But do use the two-step approach: separate filter steps from filter logic. Constructing the filter is an iterative process: you probably want to fine-tune your initial attempts.
