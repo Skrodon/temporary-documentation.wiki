@@ -9,26 +9,21 @@ Sometime webpages have a huge number of links.  The URIs themselves (when a `hre
 
 Example output:
 ```json
-     {  "canonical" : [ {
-               "rel" : "canonical",
-               "href" : "https://www.boatjump.com/en_us/rental-of/yacht/puerto-portals"
+     {  "canonical": [ {
+               "href": "https://www.boatjump.com/en_us/rental-of/yacht/puerto-portals"
             }
          ],
-         "shortcut icon" : [ {
-               "type" : "image/x-icon",
-               "href" : "https://www.boatjump.com/assets/favicon/favicon-783e85a14e.ico",
-               "rel" : "shortcut icon"
+         "shortcut icon": [ {
+               "type": "image/x-icon",
+               "href": "https://www.boatjump.com/assets/favicon/favicon-783e85a14e.ico"
             }
          ],
-         "alternate" : [ {
-               "rel" : "alternate",
-               "href" : "https://www.boatjump.com/es/alquiler-de/yate/puerto-portals",
-               "hreflang" : "es"
+         "alternate": [ {
+               "href": "https://www.boatjump.com/es/alquiler-de/yate/puerto-portals",
+               "hreflang": "es"
             },
-            {
-               "rel" : "alternate",
-               "href" : "https://www.boatjump.com/en/rental-of/yacht/puerto-portals",
-               "hreflang" : "en"
+            {  "href": "https://www.boatjump.com/en/rental-of/yacht/puerto-portals",
+               "hreflang": "en"
             }
          ]
       }
