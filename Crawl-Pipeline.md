@@ -1,6 +1,6 @@
 ## Crawl Pipeline
-* [[Pipeline join]]
-* [[Pipeline filters]]
-* [[Pipeline extract]]
-* [[Pipeline packers]]
-* [[Pipeline data licensing]]
+* [[Pipeline Filters]]
+* [[Pipeline Extract]]
+* [[Pipeline Packers]]
+* [[Pipeline Join]]
+* [[Pipeline Data Licensing]]
