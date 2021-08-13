@@ -15,7 +15,7 @@ There is a big issue with none-ASCII characters: they usually have many differen
 ```
 Some words have many of these, so only a regular expression can help you here.  Use the text match filter with a pattern like this:
 ```
-  ^M(?:u|ue|\N{LATIN SMALL LETTER U WITH CIRCUMFLEX}|u\N{COMBINING CIRCUMFLEX ACCENT})nchen$
+  \bM(?:u|ue|\N{LATIN SMALL LETTER U WITH CIRCUMFLEX}|u\N{COMBINING CIRCUMFLEX ACCENT})nchen\b
 ```
 
 ## Hit information
