@@ -40,7 +40,8 @@ Example:
 html      = any HTML or XML
 domain_nl = domain in .nl
 lang_nl   = language NLD or FRY
-cities    = words "Amsterdam", "Arnhem", "Gouda"
+cities    = words "Amsterdam", "Arnhem", "Gouda"; include hit
+bike      = pattern "bike|bicycle|fiets.*; no filter only include hit 
 
 select when html AND ((domain_nl AND lang_nl) OR cities)
 ```
