@@ -11,7 +11,7 @@ There is a big issue with none-ASCII characters: they usually have many differen
   M\N{LATIN SMALL LETTER U WITH CIRCUMFLEX}nchen
   Mu\N{COMBINING CIRCUMFLEX ACCENT}nchen
   Muenchen
-  Munchen    (lazy)
+  Munchen           # lazy author
 ```
 Some words have many of these, so only a regular expression can help you here.  Use the text match filter with a pattern like this:
 ```
