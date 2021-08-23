@@ -4,12 +4,14 @@ All extracts based on `HTML::Inspect` produce normalized (canonical) URLs, which
   * cleanup the HTML attribute
     * leading and trailing blanks are stripped
     * backslashes become forward slashes
+    * tab, cr, and lf are removed
   * As absolute base for relative URLs, it uses
     * the `<base href>` from the document, otherwise
     * the `Location:` header of the response,
     * otherwise the request URI
   * RFC3986 normalizations are applied by [`URI::Fast`](https://metacpan.org/pod/URI::Fast), like
     * `../`, `./` removal
+    * blanks and `+` are recoded to `%20`
     * lower-casing schema and hostname
     * upper-casing percent-encoded characters
     * unneeded percent encodings are removed
