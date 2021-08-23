@@ -1,6 +1,9 @@
 # URL normalization rules
 
-All extracts based on `HTML::Inspect` produce normalized (canonical) URLs, which where created according to the following rules:
+All extracts based on `HTML::Inspect` produce normalized (canonical) URLs.  The main rules are written down in RFC3986 and
+explained on [Wikipedia page about URI normalization](https://en.wikipedia.org/wiki/URI_normalization).
+
+Explicitly, our URIs are created according to the following rules:
   * cleanup the HTML attribute
     * leading and trailing blanks are stripped
     * backslashes become forward slashes
