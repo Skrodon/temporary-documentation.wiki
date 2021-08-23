@@ -3,6 +3,9 @@
 Links have many different purposes, and more and more are added.  They also have a wide variety in attributes, as can be seen on
 the [W3Schools page about 'link'](https://www.w3schools.com/tags/tag_link.asp).
 
+The links are [[normalized (canonical)|URL normalization rules]] into a canonical URL: you do not need to clean it up any further.
+
+
 ## Extracted structure
 
 Sometime webpages have a huge number of links.  The URIs themselves (when a `href` attribute is present) will also be listed in the references extractor, but this link extractor will take all attribute fields it finds.  The lower-case version of the attribute name is used as key.
