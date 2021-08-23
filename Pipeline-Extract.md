@@ -20,6 +20,7 @@ Pipeline:
 * Hits produced by the filter rules
 
 HTML inspection:
+* all produced URLs are [[normalized (canonical)|URL normalization rules]] with respect to the page they were found in.
 * information of [[classic metadata|extract meta elements]] from `<meta>` elements
 * all kinds of [[external references|extract references]], like `href` and `src`
 * facts from [[informational links|extract link elements]], via`<link>` elements
