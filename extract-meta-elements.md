@@ -3,7 +3,7 @@
 Many extensions have been made to the `<meta>` elements in HTML pages.  Not only have people be adding new values for `name`, but also various attributes where added, like `property`.  Let's call the official short list of possibilities "classic".  That subset of features found in the wild can be found at [W3Schools tag "meta"](https://www.w3schools.com/tags/tag_meta.asp)
 
 The classic `<meta>` elements come in three forms:
-* with attribute `name`
+* with attribute `name`, with a restricted set of names
 * with attribute `charset`
 * with attribute `http-equiv`
 
@@ -16,7 +16,7 @@ generator
 keywords
 viewport
 ```
-With convincing arguments, a few names can be added to this "classic" list.
+With convincing arguments, a few names MAY be added to this "classic" list later.
 
 This extractor does take all `http-equiv` records, because so many and old extensions have been made to the list of W3Schools.
 
