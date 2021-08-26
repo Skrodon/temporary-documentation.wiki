@@ -21,7 +21,9 @@ Pipeline:
 
 HTML inspection:
 * all produced URLs are [[normalized (canonical)|URL normalization rules]] with respect to the page they were found in.
-* information of [[data|extract meta elements]] from `<meta>` elements
+* the [["classic" values|extract meta elements]] from `<meta>` elements: the relatively small traditional subset of meta fields.
+* a table with [[all name values|extract meta names]] from `<meta>` elements, simple key values.
+* a list of [[all meta records|extract meta all]] from `<meta>` elements, including all attributes.
 * all kinds of [[external references|extract references]], like `href` and `src`
 * facts from [[informational links|extract link elements]], via`<link>` elements
 * [[OpenGraph|extract OpenGraph]] data extract
