@@ -21,3 +21,5 @@ Explicitly, our URIs are created according to the following rules:
     * upper-casing percent-encoded characters
     * unneeded percent encodings are removed
     * trailing empty `?` (query) and `#` (fragment) removed
+    * superfluous port numbers (port numbers which are the default for the scheme) are remove
+
