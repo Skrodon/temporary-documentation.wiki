@@ -33,5 +33,6 @@ About the used schemes: (in normalize results)
 #    112_975    1.2%  javascript:
 #          4    0.0%  ftp:
 #     18_771    0.2%  mailto:
-#     24_160    0.3%  other schemes (not always, but mostly broken)
+#     16_697    0.2%  tel:
+#      7_463    0.1%  other schemes and broken links
 ```
