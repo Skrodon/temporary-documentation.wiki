@@ -27,7 +27,7 @@ Pipeline:
 * Hits produced by the filter rules; JSON or other serialization
 
 HTML inspection (JSON or other serialization)
-* all produced URLs are [[normalized (canonical)|URL normalization rules]] with respect to the page they were found in.
+* all produced URLs are [[normalized (canonical)|URL normalization rules]] with respect to the page they were found in. You have various options to reduce the list of links, because there are so many!
 * the [["classic" values|extract meta elements]] from `<meta>` elements: the relatively small traditional subset of meta fields.
 * a table with [[all name values|extract meta names]] from `<meta>` elements, simple key values.
 * a list of [[all meta records|extract meta all]] from `<meta>` elements, including all attributes.
