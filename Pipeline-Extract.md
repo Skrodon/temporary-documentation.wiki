@@ -18,9 +18,9 @@ In standard WARC Format
 * response as WARC record; raw HTTP response wrapped in WARC headers
 
 CommonCrawl specific content
-* CommonCrawl specific metadata, JSON string
+* [CommonCrawl specific metadata (WAT)](https://commoncrawl.org/the-data/get-started/#WAT-Format), JSON string
 * CommonCrawl specific metadata; JSON wrapped in WARC headers
-* CommonCrawl extracted text, multi-line file without any mark-up
+* [CommonCrawl extracted text (WET)](https://commoncrawl.org/the-data/get-started/#WET-Format); multi-line file without any mark-up
 * CommonCrawl extracted text; wrapped in WARC headers
 
 Pipeline:
