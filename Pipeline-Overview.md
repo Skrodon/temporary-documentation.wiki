@@ -1,6 +1,6 @@
 # Pipeline Overview
 
-The "Crawl Pipeline" is an infrastructural project which gives access to data which has been collected by "Crawlers": automated processes which collect the content of websites.  All website together probably contain more than one PetaByte of useful textual information.  Crawlers attempt to download that data on a regular basis.  This project helps people who are interested to use data which third party crawlers have collected.
+The "Crawl Pipeline" is an infrastructural project, which gives access to data which has been collected by _Crawlers_: automated processes which collect the content of websites.  All public website together probably contain more than one PetaByte of useful textual information.  Crawlers attempt to download that data on a regular basis.  This project helps people who are interested to use data which third party crawlers have collected.
 
 ## The pipeline process
 
@@ -8,11 +8,11 @@ The abstract concept:
 * The "Crawl Pipeline" runs on a large number of servers.
 * Each server runs a number of processing batches in parallel.
 * Each batch processes a large number of crawled request/response pairs, usually stored in WARC files.
-* Interested parties define Tasks, which are applied to each crawl request separately.
+* Interested parties define Tasks, which are applied to each crawled pair separately.
 * Every Task consists of
   * filter rules: which response is useful for you
   * extract rules: what data would you like to collect from it (knowledge extract effort is shared)
-  * packaging rules: how would you like the extracted data to be transported
+  * packaging: how the extracted data is transported to you
 * You MUST download the result packages at least every day, otherwise they are removed.
 
 ## Current set-up
