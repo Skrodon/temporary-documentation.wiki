@@ -23,7 +23,7 @@ When multiple agencies are reporting phishing sites into the system, they may st
 
 On Copyright holder finds out (for instance via a crawling action) that a certain website contains its copyrighted material.  The website owner did not configure its license to that material via the "Console", so the holder publishes a (kind) "pay or take-down" for the violations on the site.  Legal authorities can publish a "take-down" for the site, which will cause most crawlers to ignore it, and remove already collected content.
 
-## Example: Explicit content
+## Example: explicit content
 
 Multiple organisations maintain lists of sexually rated material, it being websites with content which should not show-up when children browse the internet.  The list is culturally biased: as consumer you may adapt the rules to what you are used to. Maybe some crawlers
 do not want to crawl it, and other prefer to get it.  _Open Console_ is about publishing the facts, the consumer determines how to interpret them.
