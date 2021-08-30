@@ -13,6 +13,7 @@
   * [[Helping Search Engines|Open Console helping Search Engines]]
   * [[Legal issues|Open Console legal]]
   * [[Implementation|Open Console implementation]]
+  * [[Parctipate|Open Console participation]]
 * [[Planner]]
 * [[Who has What]]
 * [Meshy Space](https://meshy.space)
