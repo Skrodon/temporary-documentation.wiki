@@ -1,6 +1,9 @@
 # Open console initiative
 
-* [[Open Console, summary]]
-* [[Open Console, the Bigger Picture]]
-* [[Open Console helping Search Engines]]
-* [[Open Console legal issues]]
+Find below content for separate web-pages within Open Console website.
+
+* [[Summary|Open Console, summary]]
+* [[The Bigger Picture|Open Console, the Bigger Picture]]
+* [[Helping Search Engines|Open Console helping Search Engines]]
+* [[Legal issues|Open Console legal]]
+* [[Implementation|Open Console implementation]]
