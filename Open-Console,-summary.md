@@ -13,6 +13,6 @@ However, there are potentially more resources about websites which will get a pl
 
 ## Legal aspects
 
-Open Console will protect its data under EU law, which means: maximum privacy protection. Hardware will be hosted in the EU.  We will only use tools which are Open Source.  Operation will (probably via an Association of Data Providers and Consumers) keep the collected data and interfaces open for everyone.
+Open Console will protect its data under EU law, which means: maximum privacy protection. Hardware will be hosted in the EU.  We will only use tools which are Open Source.  The collected data and interfaces will (probably via an Association of Data Providers and Consumers) be kept open for everyone.
 
 We will not own the data shared, and are not responsible for the content.  Data may be encrypted and offered for a price, as long as the (validated) owner of the website or domain can access it for free.   
