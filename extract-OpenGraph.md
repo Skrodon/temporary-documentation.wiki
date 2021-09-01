@@ -8,7 +8,7 @@
 * When a property MAY have attributes (like `og:image`) it is called a _Structure_.  We will always return it as a HASH (associative array) even when there are not attributes specified.
 * When a property MAY repeat (be an array, like `og:image`) it will always either be missing from the returned data-set or an _Array_. Even when only found once, it will be returned as _Array_ of length one.
 
-TODO: include examples for each of the `og.type` variations.
+[TODO: include examples for each of the `og.type` variations. In JSON format]
 
 ## Currently not supported
 
