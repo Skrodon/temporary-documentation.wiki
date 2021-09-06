@@ -1,6 +1,6 @@
 # Pipeline Overview
 
-The "Crawl Pipeline" is an infrastructural project, which gives access to data which has been collected by _Crawlers_: automated processes which collect the content of websites.  All public website together probably contain more than one PetaByte of useful textual information.  Crawlers attempt to download that data on a regular basis.  This project helps people who are interested to use data which third party crawlers have collected.
+The "Crawl Pipeline" is an infrastructural project, which gives access to data which has been collected by _Crawlers_: automated processes which collect the content of websites.  All public websites together probably contain more than one PetaByte of useful textual information.  Crawlers attempt to download that data on a regular basis.  This project helps people who are interested to use data which third party crawlers have collected.
 
 ## The pipeline process
 
@@ -19,4 +19,4 @@ The abstract concept:
 
 At the moment, the "Crawl Pipeline" runs on one server, with 6 batches in parallel.  It is able to process the CommonCrawl published data-set, which is 350TB per month.  It runs two Tasks.
 
-Have a look at the available filters and extraction rules, to see whether we offer enough you keep you from crawling yourself.
+Have a look at the available filters and extraction rules, to see whether we offer enough to keep you from crawling yourself.
