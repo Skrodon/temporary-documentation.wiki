@@ -38,7 +38,7 @@ How and where the data-structure with the facts are transported is your decision
          ]
    }
 ```
-You may select a sub-set for your extraction (for instance only "image src") because the full list is really large: average about 150 URLs per HTML file.
+You may select a sub-set for your extraction (for instance only "img_src") because the full list is really large: average about 150 URLs per HTML file.
 
 You may also restrict the returned data with the following limits:
 * maximum links per set
