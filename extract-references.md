@@ -1,8 +1,8 @@
 # Extraction of References
 
-Many HTML elements contain URIs pointing to other internet locations.  All links are collected, but you may select a sub-set for your extraction because the full list is large (average about 150 URLs per HTML file).
+Many HTML elements contain URIs pointing to other internet locations.
 
-The following attributes are collected:
+The following attributes are collected when you need all:
 ```
   a        href
   area     href
@@ -38,4 +38,10 @@ How and where the data-structure with the facts are transported is your decision
          ]
    }
 ```
-You may select a sub-set for your extraction because the full list is really large (average about 150 URLs per HTML file).
+You may select a sub-set for your extraction (for instance only "image src") because the full list is really large: average about 150 URLs per HTML file.
+
+You may also restrict the returned data with the following limits:
+* maximum links per set
+* only http/https
+* only mailto
+* matching some regular expression, for instance top-level domain or extension.
