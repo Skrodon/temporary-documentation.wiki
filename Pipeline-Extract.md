@@ -36,10 +36,14 @@ HTML inspection (JSON or other serialization)
 * [[OpenGraph|extract OpenGraph]] data extract
 
 ## Ideas for other extracts
+
 Ask for them to be implemented, if you have a used for it:
 * [TwitterCards](https://developer.twitter.com/en/docs/twitter-for-websites/cards/)
 * [AGLS Metadata Standard](https://agls.gov.au/), Australian governmental standard which shows as `<meta name="AGLSTERMS.*">`
 * RDFa content in HTML
 * DublinCore `<meta name="dc.*">` and `<meta name="dcterm.*">`
+* Cookies set by the Response
+* Which CMS framework is used
+* Response time
 
 More ideas? Please report them, even if you do not need them (yet).
