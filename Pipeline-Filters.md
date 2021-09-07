@@ -1,6 +1,6 @@
 # Pipeline filters
 
-The "Crawl Pipeline" converts crawl results from third party crawlers into a standardized "Product".  Potentially, there are many kinds of products, but at the moment these are only successful HTTP-request/response/text results produced by CommonCrawl.  The filters, however, are abstract enough to work with many other data providers and formats.  What do you need?  What data can you offer to other people?
+The "Crawl Pipeline" converts crawl results from third party crawlers into a standardized "Product".  Potentially, there are many kinds of products, but at the moment these are only successful HTTP-request/response/text results, produced by CommonCrawl.  The filters, however, are abstract enough to work with many other data providers and formats.  What do you need?  What data can you offer to other people?
 
 ## Available Filters
 
@@ -28,7 +28,7 @@ Each filter rule describes which name it uses, and which additional information 
 
 Correctly implementing the filters requires deep understanding of the internals of the Pipeline (which also do change every once in a while), so that's a job we do for you. To be able to implement the filter, you need to give us a formal description of your need.
 
-For each the filter rules you need
+For each of the filter rules you need
 * give it a label, like "A" or "lang_nl"
 * tell the filter parameter, for instance "language NLD or FRY"
 * tell whether you would like to get the 'hit' information in the result.
