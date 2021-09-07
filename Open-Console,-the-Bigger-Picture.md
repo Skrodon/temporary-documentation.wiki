@@ -1,6 +1,6 @@
 # The Bigger Picture
 
-Although the first generation of Open Console focusses on improving the contact between Search Engines and Websites to improve the quality of indexing, this is just the first step.  There are potentially more resources about websites which will get a place as well.
+Although the first generation of Open Console focuses on improving the contact between Search Engines and Websites to improve the quality of indexing, this is just the first step.  There are potentially more resources about websites which will get a place as well.
 
 Potential other applications include
 
@@ -17,11 +17,11 @@ Open Console is not just about improving indexing in search engines: it is about
 Open Console is about sharing data: not point-to-point, public publication and consumers.  For instance, a National Cyber Security agency could publish newly reported phishing sites.  A search index could automatically remove web-pages collected from that site, because it trusts the source of that fact.  The ISP who hosts the site which is flagged, can take it down immediately.  The owner of the website
 will immediately see that it has been taken down, and who had reported it: maybe his site had a hostile take-over.
 
-When multiple agencies are reporting phishing sites into the system, they may start data standard to make their reports compatible.  Or they (or other party) may create an aggregator which combines then into a single, new publication.
+When multiple agencies are reporting phishing sites into the system, they may start data standard to make their reports compatible.  Or they (or other party) may create an aggregator which combines them into a single, new publication.
 
 ## Example: copyright
 
-On Copyright holder finds out (for instance via a crawling action) that a certain website contains its copyrighted material.  The website owner did not configure its license to that material via the "Console", so the holder publishes a (kind) "pay or take-down" for the violations on the site.  Legal authorities can publish a "take-down" for the site, which will cause most crawlers to ignore it, and remove already collected content.
+A Copyright holder finds out (for instance via a crawling action) that a certain website contains its copyrighted material.  The website owner did not configure its license to that material via the "Console", so the holder publishes a (kind) "pay or take-down" for the violations on the site.  Legal authorities can publish a "take-down" for the site, which will cause most crawlers to ignore it, and remove already collected content.
 
 ## Example: explicit content
 
@@ -30,4 +30,5 @@ do not want to crawl it, and other prefer to get it.  _Open Console_ is about pu
 
 This use is not limited to explicit content: it can also flag hate speech webpages, mis-information, political content, SEO spam-farms, or out-dated information.  Or even "This website contains food recipes".
 
-The _Open Console_ infrastructure does not care who is publishing what: it is to the consumer judge and interpret the source.
+The _Open Console_ infrastructure does not care who is publishing what: it is to the consumer to judge and interpret the source.
+

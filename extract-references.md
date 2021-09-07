@@ -45,3 +45,4 @@ You may also restrict the returned data with the following limits:
 * only http/https
 * only mailto
 * matching some regular expression, for instance top-level domain or extension.
+

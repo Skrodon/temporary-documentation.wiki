@@ -1,6 +1,6 @@
 # Filter based on text size
 
-This filter will return a Hit, only there there is a text extract for the response, and when this extract has a certain minimum size (in UTF8)
+This filter will return a Hit, only when there is a text extract for the response, and when this extract has a certain minimum size (in UTF8)
 
 The text extraction effort is shared.  The text extraction may be done by the origin (like in the CommonCrawl case), and may have their own restrictions as well.
 

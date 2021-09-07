@@ -7,7 +7,7 @@ not "only names", then you get a more complex data-structure back.  You MAY spec
 
 The output is an array of objects (HASHes, associative arrays), each a single parsed `<meta>` element.
 
-The order of the file is kept, because that MIGHT be important.  For instance, the order is important for OpenGraph data to relate
+The order of elements in the file is kept, because that MIGHT be important.  For instance, the order is important for OpenGraph data to relate
 attributes (like `og:image:width`) to the correct object (like `og:image`).  Anyway: this is what you get (shown in JSON)
 
 ```json

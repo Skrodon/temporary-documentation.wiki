@@ -1,7 +1,7 @@
 # Extract the `<link>` elements
 
 Links have many different purposes, and more and more are added.  They also have a wide variety in attributes, as can be seen on
-the [W3Schools page about 'link'](https://www.w3schools.com/tags/tag_link.asp).
+the [MDN page about 'link'](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link).
 
 The links are [[normalized (canonical)|URL normalization rules]] into a canonical URL: you do not need to clean it up any further.
 
