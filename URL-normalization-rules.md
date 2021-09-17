@@ -6,20 +6,23 @@ explained on [Wikipedia page about URI normalization](https://en.wikipedia.org/w
   * Interesting real life [[HTML link statistics]]
 
 Explicitly, our URIs are created according to the following rules:
-  * cleanup the HTML attribute
-    * leading and trailing blanks are stripped
-    * backslashes become forward slashes
-    * tab, cr, and lf are removed
   * As absolute base for relative URLs, it uses
     * the `<base href>` from the document, otherwise
     * the `Location:` header of the response,
     * otherwise the request URI
-  * RFC3986 normalizations are applied by [`URI::Fast`](https://metacpan.org/pod/URI::Fast), like
-    * `../`, `./` removal
-    * blanks and `+` are recoded to `%20`
-    * lower-casing schema and hostname
+  * HTML formatting issues are circumvented
+    * leading and trailing blanks are stripped
+    * backslashes become forward slashes
+    * tab, cr, lf, and vt are removed including following blanks
+    * blanks are recoded to `%20`
+    * utf8 auth, path and query characters are hex encoded and verified
+    * utf8 in hostnames is converted into IDN
+  * RFC3986 normalizations are applied by `HTML::Inspect::Normalize` (not on CPAN yet), like
+    * `../`, and `./` removal
+    * `+` is recoded to `%20`
+    * lower-casing scheme
     * upper-casing percent-encoded characters
     * unneeded percent encodings are removed
-    * trailing empty `?` (query) and `#` (fragment) removed
-    * superfluous port numbers (port numbers which are the default for the scheme) are remove
-
+    * The fragment is removed.
+    * superfluous port numbers are removed
+  * Probably most important: all url components are validated so do not need additional checks.
