@@ -23,6 +23,7 @@ Explicitly, our URIs are created according to the following rules:
     * lower-casing scheme
     * upper-casing percent-encoded characters
     * unneeded percent encodings are removed
-    * The fragment is removed.
+    * hostnames are lower-cased
     * superfluous port numbers are removed
+    * The fragment is removed.
   * Probably most important: all url components are validated so do not need additional checks.
