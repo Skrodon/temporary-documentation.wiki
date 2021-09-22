@@ -19,11 +19,13 @@ Explicitly, our URIs are created according to the following rules:
     * utf8 in hostnames is converted into IDN
   * RFC3986 normalizations are applied by `HTML::Inspect::Normalize` (not on CPAN yet), like
     * `../`, and `./` removal
+    * remove repeating slashes
     * `+` is recoded to `%20`
     * lower-casing scheme
     * upper-casing percent-encoded characters
     * unneeded percent encodings are removed
     * hostnames are lower-cased
+    * remove trailing dot from hostname
     * superfluous port numbers are removed
     * The fragment is removed.
   * Probably most important: all url components are validated so do not need additional checks.
