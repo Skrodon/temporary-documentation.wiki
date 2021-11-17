@@ -38,6 +38,7 @@ HTML inspection (JSON or other serialization)
 ## Ideas for other extracts
 
 Ask for them to be implemented, if you have a use for it:
+* Various [Microformats](https://en.wikipedia.org/wiki/Microformat) like vcard, hMedia, ..
 * [TwitterCards](https://developer.twitter.com/en/docs/twitter-for-websites/cards/)
 * [AGLS Metadata Standard](https://agls.gov.au/), Australian governmental standard which shows as `<meta name="AGLSTERMS.*">`
 * RDFa content in HTML
