@@ -1,5 +1,5 @@
 * The [[Skrodon]] Project
-* [[Crawl Pipeline]] in website!
+* <s>Crawl Pipeline</s> in website!
 * [[Open Console]]
   * [[Summary|Open Console, summary]]
   * [[The Bigger Picture|Open Console, the Bigger Picture]]
