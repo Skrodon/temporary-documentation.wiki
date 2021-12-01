@@ -1,12 +1,5 @@
 * The [[Skrodon]] Project
-* [[Crawl Pipeline]]
-  * [[Overview|Pipeline Overview]]
-  * [[Products|Pipeline Products]]
-  * [[Filters|Pipeline Filters]]
-  * [[Extract|Pipeline Extract]]
-  * [[Packaging|Pipeline Packers]]
-  * [[Participate|Pipeline Join]]
-  * [[License|Pipeline Data Licensing]]
+* [[Crawl Pipeline]] in website!
 * [[Open Console]]
   * [[Summary|Open Console, summary]]
   * [[The Bigger Picture|Open Console, the Bigger Picture]]
